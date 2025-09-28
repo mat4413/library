@@ -1,0 +1,324 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    interpolate-size: allow-keywords;
+  }
+}
+
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  background-color: #121212;
+  
+}
+
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+input, button, textarea, select {
+  font: inherit;
+}
+
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+
+p {
+  text-wrap: pretty;
+}
+h1, h2, h3, h4, h5, h6 {
+  text-wrap: balance;
+}
+
+#root, #__next {
+  isolation: isolate;
+}
+
+.mainContainer{
+  background-color: #121212;
+  width: 100vw;
+  height: 100vh;
+
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  grid-template-rows: 3rem 1fr;
+
+  padding-top: 2rem;
+  padding-left: 2rem;
+  padding-right: 2rem;
+  padding-bottom: 2rem;
+  gap: 2rem;
+}
+
+.header {
+  color: #eaeaea;
+  text-align: center;
+}
+
+.tableContainer,
+.formContainer {
+  background-color: #2c2c2c;
+  border-radius: 10px;
+
+  color: #eaeaea
+}
+
+.tableContainer {
+  padding: 2rem;
+}
+
+.formContainer {
+  padding: 2rem;
+  
+}
+
+input{
+  width: 100%;
+  padding: 12px;
+  width: 100%;
+  margin-bottom: 2rem;
+  border-radius: 10px;
+  border-style: none;
+  border: none;
+}
+
+input:focus{
+   outline: none;
+}
+
+
+
+
+  .checkbox-wrapper-64 input[type="checkbox"] {
+    visibility: hidden;
+    display: none;
+    
+  }
+
+  .checkbox-wrapper-64 *,
+  .checkbox-wrapper-64 ::after,
+  .checkbox-wrapper-64 ::before {
+    box-sizing: border-box;
+    
+  }
+
+  /* The switch - the box around the slider */
+  .checkbox-wrapper-64 .switch {
+    font-size: 17px;
+    position: relative;
+    display: inline-block;
+    width: 3.5em;
+    height: 2em;
+  }
+
+  /* Hide default HTML checkbox */
+  .checkbox-wrapper-64 .switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+  }
+
+  /* The slider */
+  .checkbox-wrapper-64 .slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #fff;
+    border: 1px solid #acaba9;
+    transition: .4s;
+    border-radius: 30px;
+  }
+
+  .checkbox-wrapper-64 .slider:before {
+    position: absolute;
+    content: "";
+    height: 1.4em;
+    width: 1.4em;
+    border-radius: 20px;
+    left: 0.27em;
+    bottom: 0.25em;
+    background-color: #adb5bd;
+    transition: .4s;
+  }
+
+  .checkbox-wrapper-64 input:checked + .slider {
+    background-color: #00ff4c;
+    border: 1px solid #00ff4c;
+  }
+
+  .checkbox-wrapper-64 input:focus + .slider {
+    box-shadow: 0 0 1px #00ff4c;
+  }
+
+  .checkbox-wrapper-64 input:checked + .slider:before {
+    transform: translateX(1.4em);
+    background-color: #fff;
+  }
+
+
+.addBtn {
+  appearance: none;
+  background-color: #acaba9;
+  border: none;
+  border-radius: 15px;
+  box-sizing: border-box;
+  color: #2c2c2c;
+  cursor: pointer;
+  display: inline-block;
+  font-family: Roobert,-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol";
+  font-size: 16px;
+  font-weight: 600;
+  line-height: normal;
+  margin: 0;
+  min-height: 60px;
+  min-width: 0;
+  outline: none;
+  padding: 16px 24px;
+  text-align: center;
+  text-decoration: none;
+  transition: all 300ms cubic-bezier(.23, 1, 0.32, 1);
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  width: 100%;
+  will-change: transform;
+  margin-top: 2rem;
+}
+
+.addBtn:disabled,
+.deleteBtn:disabled {
+  pointer-events: none;
+}
+
+.addBtn:hover,
+.deleteBtn:hover {
+  color: #fff;
+  background-color: #1A1A1A;
+  box-shadow: rgba(0, 0, 0, 0.25) 0 8px 15px;
+  transform: translateY(-2px);
+}
+
+.addBtn:active,
+.deleteBtn:active, {
+  box-shadow: none;
+  transform: translateY(0);
+}
+
+.formTitle {
+  margin-bottom: 2rem;
+}
+
+
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+    
+}
+
+td, th {
+  border: 1px solid #dbcaa6;
+  padding: 1rem;
+  text-align: left;
+  
+  
+  
+  
+}
+
+thead {
+  background-color:#acaba9;
+  color:#3d3d3c;
+
+
+}
+
+tbody tr:nth-child(odd) {
+  background-color: #3d3d3c;
+
+}
+
+tbody tr:hover{
+  background: #121212;
+}
+
+
+.headerTitle {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+}
+
+svg {
+  fill:#cf5b5b;
+  width: 3.5rem;
+}
+
+.icon {
+  justify-self: end;
+}
+
+.title {
+  justify-self: start;
+}
+
+
+
+.readColumn{
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.deleteCell {
+  
+  border: none;
+  background-color:#2c2c2c;
+  margin: 0;
+  
+  
+
+  
+}
+
+.deleteBtn {
+  
+  appearance: none;
+  background-color: #acaba9;
+  border: none;
+  border-radius: 15px;
+  box-sizing: border-box;
+  color: #2c2c2c;
+  cursor: pointer;
+  display: inline-block;
+  font-family: Roobert,-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol";
+  font-size: 16px;
+  font-weight: 600;
+  line-height: normal;
+  margin: 0;
+  
+  outline: none;
+  
+  text-align: center;
+  text-decoration: none;
+  transition: all 300ms cubic-bezier(.23, 1, 0.32, 1);
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  padding: 0.5rem;
+  will-change: transform;
+ 
+}
